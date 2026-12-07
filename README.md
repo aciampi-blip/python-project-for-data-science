@@ -1,0 +1,1 @@
+This project extracts historical stock price and revenue data for Tesla and GameStop using Python (yfinance and web scraping), cleans and structures the datasets with pandas, and builds visual dashboards comparing stock prices against revenue over time.
